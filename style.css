@@ -325,10 +325,14 @@ small {
 
 .articles-photo {
 	/* Just in case there are inline attributes */
+	/*aspect-ratio: 4 / 3;*/
+	object-fit: cover; /* Lấp đầy khung mà không bị méo hình */
+	display: block;
 	cursor: pointer;
 	width: 100%;
 	height: auto;
 	display: inline-block;
+	
 }
 
 .articles-wrap {
